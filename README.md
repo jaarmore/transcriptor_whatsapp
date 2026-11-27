@@ -78,8 +78,8 @@ pip install -r requirements.txt
 
 ## 👤 Autor y Contacto
 
-* **Autor:** Smith Brown
-* **Correo de contacto:** [smithbrown@gmail.com](mailto:smithbrown@gmail.com)
+* **Autor:** Jackson Moreno
+* **Correo de contacto:** [jaarmore@gmail.com](mailto:jaarmore@gmail.com)
 
 ## 📄 Licencia
 
